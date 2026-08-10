@@ -1,0 +1,15 @@
+{
+  "name": "date-invite",
+  "version": "1.0.0",
+  "description": "Кездесуге шақыру сайты — frontend + backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#fff6f9">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="description" content="videographytest">
+<title>1suraq</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-blob blob-1" aria-hidden="true"></div>
+  <div class="bg-blob blob-2" aria-hidden="true"></div>
+
+  <main class="wrapper">
+
+    <section id="view-intro" class="card view">
+      <div class="photo-frame">
+        <img src="images/intro-photo.jpg" alt="Фото" width="700" height="1250">
+      </div>
+      <p class="title title-intro">Қалайсын, балапан?</p>
+      <p class="subtitle">Бір-ақ сұрақ бар соған жауап беріп жібер енді.</p>
+      <button id="intro-btn" class="btn btn-yes btn-wide" type="button">Жалғастыру</button>
+    </section>
+
+    <section id="view-invite" class="card view hidden fade-out">
+      <p class="eyebrow">неғой жаңағы</p>
+      <h1 class="title">Кешке жүріп қайтпадық па?</h1>
+
+      <div id="play-area" class="play-area">
+        <button id="yes-btn" class="btn btn-yes" type="button">Иә</button>
+        <button id="no-btn" class="btn btn-no" type="button">Жоқ</button>
+      </div>
+
+      <p id="tease" class="tease" aria-live="polite"></p>
+    </section>
+
+    <section id="view-confirm" class="card view hidden fade-out">
+      <p class="eyebrow">Молодеццц</p>
+      <h1 class="title">правильный ответ</h1>
+      <p class="subtitle">Енді осы кнопканы бас маған сообщение келед сонда.</p>
+      <button id="whatsapp-btn" class="btn btn-whatsapp" type="button">Келісемін</button>
+      <p class="hint">Кнопканы бассаң WhatsApp ашылады</p>
+    </section>
+
+    <section id="view-goodbye" class="card view hidden fade-out">
+      <div class="photo-frame">
+        <img src="images/intro-photo.jpg" alt="Фото" width="700" height="1250">
+      </div>
+      <p class="title title-intro">Жаскы балапан.</p>
+      <p class="subtitle">Көріскенше 🩷</p>
+    </section>
+
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
