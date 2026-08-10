@@ -3,7 +3,7 @@
 
   // ---- config ----
   const WHATSAPP_NUMBER = "77076212009"; // халықаралық форматта, "+" белгісіз
-  const WHATSAPP_TEXT = "Сәлем! Мен сенімен кездесуге келісемін.";
+  const WHATSAPP_TEXT = "Жаскы жаскы , айтишник бала";
   const DODGE_DISTANCE = 90; // px
   const DODGE_COOLDOWN = 180; // ms
 
